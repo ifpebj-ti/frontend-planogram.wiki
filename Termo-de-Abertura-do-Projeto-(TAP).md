@@ -6,6 +6,6 @@ A necessidade de otimizar a disposição e a visualização dos produtos em farm
 ### 1.2 Objetivo do Projeto
 Desenvolver uma ferramenta MVP de planograma para farmácias, que permita organizar os produtos nas prateleiras de forma visual, registrar entradas e saídas de estoque de forma simplificada e exibir o status de ocupação dos produtos em um painel fácil de usar. O projeto deve ser implementado dentro do prazo de 4 meses, com foco na usabilidade, simplicidade e baixo custo de manutenção.
 
-##2. Descrição do Projeto
+## 2. Descrição do Projeto
 Este projeto tem como objetivo entregar um sistema web responsivo para a organização de produtos nas prateleiras de farmácias. O sistema deve incluir as seguintes funcionalidades principais:
 

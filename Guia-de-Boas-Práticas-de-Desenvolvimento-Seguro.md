@@ -7,7 +7,7 @@ Este documento estabelece um conjunto de boas práticas para o desenvolvimento s
 ## 2. Princípios Gerais de Segurança
 Os princípios gerais adotados neste projeto de planograma incluem:
 
-- **Confidencialidade**: Assegurar que as informações, como dados de produtos e fluxos de estoque, sejam acessíveis apenas por usuários autorizados.
+- **Confidencialidade**: Assegurar que as informações, como dados e fluxos de produtos, sejam acessíveis apenas por usuários autorizados.
 - **Integridade**: Garantir que os dados mantidos e manipulados pela aplicação não sejam alterados de forma não autorizada.
 - **Disponibilidade**: Certificar que o sistema permaneça disponível para seus usuários de maneira confiável e consistente.
 
@@ -26,7 +26,7 @@ Durante a fase de planejamento, identificar requisitos de segurança que abordem
 ### 3.3 Design Seguro
 - Implementação de criptografia para proteger dados sensíveis, como as informações sobre produtos, vendas e senhas dos usuários.
 - Definição de casos de uso para autenticação e autorização, garantindo que apenas usuários autorizados possam alterar ou acessar informações críticas.
-- Adoção de padrões de codificação segura e frameworks de segurança, como **Fastify** e **NestJS**, para garantir segurança estrutural.
+- Adoção de padrões de codificação segura e frameworks de segurança, como Fastify e NestJS, para garantir segurança estrutural.
 
 ### 3.4 Implementação Segura
 Seguindo as práticas recomendadas pela OWASP:

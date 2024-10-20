@@ -4,7 +4,7 @@ Este documento descreve as práticas de DevSecOps para o projeto de planograma d
 ## 2. Pipeline de CI/CD
 O processo de entrega e integração contínua é essencial no ciclo de desenvolvimento de software, pois permite que as equipes desenvolvam, testem e implementem novas funcionalidades de forma rápida e eficiente. Ao adotar essa abordagem, garantimos que todas as entregas atendam a rigorosos critérios de aceitação, o que não apenas aumenta a qualidade do produto final, mas também proporciona uma maior confiança nas versões liberadas. Essa prática ajuda a identificar e corrigir problemas rapidamente, resultando em um desenvolvimento mais ágil e colaborativo.
 
-![d](https://www.google.com/url?sa=i&url=https%3A%2F%2Faws.amazon.com%2Fpt%2Fdocker%2F&psig=AOvVaw2YVY8BoNKOLOUyZehUpz6D&ust=1729478852543000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCMj6-vb4m4kDFQAAAAAdAAAAABAE)
+![](https://github.com/ifpebj-ti/frontend-planogram/blob/main/image/DevSecOps.png)
 
 ### 2.1 Planejamento
 

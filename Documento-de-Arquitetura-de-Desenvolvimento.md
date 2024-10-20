@@ -18,8 +18,6 @@ As camadas principais da Clean Architecture incluem:
 * Interface Adapters: Adaptam os dados entre os casos de uso e as interfaces externas, como bancos de dados ou serviços.
 * Frameworks & Drivers: Responsáveis por detalhes de infraestrutura, como bancos de dados, APIs, e outros sistemas externos. São mantidos fora das camadas centrais, lidando apenas com detalhes técnicos.
 
-### 2.2 Diagrama de Camadas do Sistema
-
 ## 3 Componentes Principais
 ### 3.1 Front-end (Next.js)
 A interface de usuário para o projeto do planograma, implementada em Next.js, permite que o usuário visualize a disposição de produtos, interaja com o fluxo de entrada e saída, e analise o desempenho de cada categoria de produtos.

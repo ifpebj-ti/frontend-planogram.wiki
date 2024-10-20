@@ -9,7 +9,7 @@ O sistema de planograma tem como finalidade otimizar a disposição visual e est
 ### 2.1 Visão Geral
 A Clean Architecture divide a aplicação em camadas concêntricas que isolam o domínio central do sistema das interfaces externas, visando garantir que mudanças em tecnologias externas (bancos de dados, interfaces de usuário, etc.) não afetem a lógica de negócio.
 
-![](https://blog.cleancoder.com/uncle-bob/2012/08/13/the-clean-architecture.html)
+![](https://blog.cleancoder.com/uncle-bob/images/2012-08-13-the-clean-architecture/CleanArchitecture.jpg)
 
 As camadas principais da Clean Architecture incluem:
 

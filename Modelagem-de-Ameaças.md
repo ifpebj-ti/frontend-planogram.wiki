@@ -1,7 +1,10 @@
 ## 1. Introdução
 A modelagem de ameaças identifica vulnerabilidades potenciais e define controles para mitigar riscos associados ao desenvolvimento do planograma, focado na disposição visual de produtos. Baseando-se na metodologia STRIDE, esta modelagem considera cada componente do sistema e analisa as ameaças potenciais.
 
-## 2. Diagrama de fluxo de dados
+## 2. Diagrama de fluxo de dados (DFD)
+O Diagrama abaixo exemplifica o fluxo de dados do sistema, demonstrando o fluxo de visualização da prateleira.
+
+![](https://github.com/ifpebj-ti/frontend-planogram/blob/main/image/DFD.png)
 
 ## 3. Identificação de Componentes do Sistema
 A modelagem de ameaças será realizada levando em consideração os componentes:

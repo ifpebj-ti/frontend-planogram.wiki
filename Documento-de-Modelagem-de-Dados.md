@@ -19,8 +19,8 @@ Imagem do diagrama
 * **Atributos:**
   * ID (PK): Identificador único do usuário.
 
-### 5. Relacionamentos
-## 5.1. Relacionamento Usuário - Movimentação de Produto
+## 5. Relacionamentos
+### 5.1. Relacionamento Usuário - Movimentação de Produto
 * **Descrição:** Um usuário pode realizar várias movimentações de produtos.
 * **Relacionamento:** Um-para-Muitos.
 * **Detalhes:** Cada movimentação de produto deve ser associada a um único usuário, mas um usuário pode realizar várias movimentações.

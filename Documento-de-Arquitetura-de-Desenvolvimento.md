@@ -35,6 +35,8 @@ O projeto usa Docker para garantir que os ambientes de desenvolvimento, teste e 
 O Diagrama de Container apresenta uma visão de alto nível da arquitetura do sistema de planograma, demonstrando como os diferentes componentes interagem e se comunicam entre si.
 No contexto do user story "Visualizar Prateleiras", o Diagrama de Container abaixo, demonstra como o sistema lida com a exibição das prateleiras e os produtos alocados.
 
+![](https://github.com/ifpebj-ti/frontend-planogram/blob/main/image/DiagramaDeContainers.png)
+
 ## 5. Diagrama de Fluxo
 O Diagrama de Fluxo de Dados detalha o ciclo de vida das informações e a comunicação entre os componentes do sistema de planograma. Ele descreve como os dados se movem dentro da aplicação quando o usuário interage com o sistema, fornecendo uma visão clara do caminho percorrido por cada requisição, desde a interface até o banco de dados e de volta.
 O Diagrama de Fluxo de Dados abaixo, detalha como os dados fluem dentro do sistema para permitir que o operador visualize as prateleiras e seus produtos.

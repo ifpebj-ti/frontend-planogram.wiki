@@ -49,7 +49,7 @@ A modelagem de ameaças será realizada levando em consideração os componentes
     2. Usar um firewall para bloquear tráfego suspeito e detectar anomalias.
 
 ### 4.6 Elevation of Privilege (Elevação de Privilégio)
-* **Ameaça:**Um usuário comum consegue elevar seus privilégios para um nível administrativo.
+* **Ameaça:** Um usuário comum consegue elevar seus privilégios para um nível administrativo.
 * **Cenário:** Um funcionário normal consegue modificar o produto ou alterar o layout de prateleiras sem a devida permissão.
 * **Mitigação:**
     1. Implementar controle de acesso granular, garantindo que os usuários só tenham os privilégios estritamente necessários.

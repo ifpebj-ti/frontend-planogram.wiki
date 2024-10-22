@@ -8,8 +8,8 @@ O Projeto Planograma tem como objetivo otimizar a organização e a visibilidade
 A equipe do Projeto Planograma é composta por:
 
 ### 1. Elayne Melo
-* **Função:** PO (Product Owner)
-* **Responsabilidades:** Coordenação das atividades do projeto, gestão da equipe e comunicação com as partes interessadas.
+* **Função:** PO (Product Owner) e UI/UX
+* **Responsabilidades:** Coordenação das atividades do projeto, gestão da equipe, comunicação com as partes interessadas e construção da prototipação.
 
 ### 2. Ana Violeta
 * **Função:** Dev Frontend

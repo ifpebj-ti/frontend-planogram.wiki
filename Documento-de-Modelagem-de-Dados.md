@@ -34,7 +34,7 @@ O sistema de Planograma tem como objetivo gerenciar a organização de produtos 
 * **Atributos:**
   * ID (PK): Identificador único da categoria.
   * nome: Nome da categoria/slot.
-  * venda_total_dia: Quantidade total diária de todos os produtos na categoria/slot.
+  * venda_total_dia: Quantidade total de venda diária de todos os produtos na categoria/slot.
   * id_prateleira (FK): Referência a prateleira ao qual a categoria está alocada.
 
 ### 4.4. Prateleira

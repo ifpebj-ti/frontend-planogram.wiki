@@ -6,7 +6,7 @@ O sistema de Planograma tem como objetivo gerenciar a organização de produtos 
 
 ## 3. Diagrama Entidade-Relacionamento (ER)
 
-Imagem do diagrama
+![](https://github.com/ifpebj-ti/frontend-planogram/blob/main/image/ER-planograma.png)
 
 ## 4. Descrição das Entidades e Atributos
 ### 4.1. Usuário

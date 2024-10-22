@@ -33,5 +33,6 @@ Aqui você encontrará informações detalhadas sobre a estrutura do projeto, gu
 * [Documento de Arquitetura de Desenvolvimento](https://github.com/ifpebj-ti/frontend-planogram/wiki/Documento-de-Arquitetura-de-Desenvolvimento)
 * [Documento de Modelagem de Dados](https://github.com/ifpebj-ti/frontend-planogram/wiki/Documento-de-Modelagem-de-Dados)
 * [Modelagem de Ameaças](https://github.com/ifpebj-ti/frontend-planogram/wiki/Modelagem-de-Amea%C3%A7as)
+* [Plano de Testes](https://github.com/ifpebj-ti/frontend-planogram/wiki/Plano-de-Testes)
 * [Guia de Boas Práticas de Desenvolvimento Seguro](https://github.com/ifpebj-ti/frontend-planogram/wiki/Guia-de-Boas-Pr%C3%A1ticas-de-Desenvolvimento-Seguro)
 * [DevSecOps (CI/CD e Deploy)](https://github.com/ifpebj-ti/frontend-planogram/wiki/DevSecOps-(CI-CD-e-Deploy))

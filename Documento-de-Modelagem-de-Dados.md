@@ -6,7 +6,7 @@ O sistema de Planograma tem como objetivo gerenciar a organização de produtos 
 
 ## 3. Diagrama Entidade-Relacionamento (ER)
 
-![](https://github.com/ifpebj-ti/frontend-planogram/blob/main/image/ER-planograma.png)
+![](https://github.com/ifpebj-ti/frontend-planogram/blob/main/image/Diagrama-ER.png)
 
 ## 4. Descrição das Entidades e Atributos
 ### 4.1. Usuário
@@ -29,11 +29,12 @@ O sistema de Planograma tem como objetivo gerenciar a organização de produtos 
   * fornecedor: Nome do fornecedor responsável pelo fornecimento do produto.
   * venda_por_dia: Quantidade média de vendas diárias do produto, usada para análises de desempenho.
 
-### 4.3. Categoria
+### 4.3. Categoria/Slot
 * **Descrição:** Representa as categorias que os produtos são organizados.
 * **Atributos:**
   * ID (PK): Identificador único da categoria.
   * nome: Nome da categoria/slot.
+  * venda_total_dia: Quantidade total diária de todos os produtos na categoria/slot.
   * id_prateleira (FK): Referência a prateleira ao qual a categoria está alocada.
 
 ### 4.4. Prateleira

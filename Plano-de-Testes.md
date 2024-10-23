@@ -16,9 +16,9 @@ O objetivo principal é validar as funcionalidades e garantir que o sistema oper
 * **Descrição:** Testar a integração entre diferentes módulos, como o módulo de prateleiras e o de movimentação de slots/categoria.
 
 ### 3.3. Teste de Sistema (End-to-End)
-Objetivo: Validar que o sistema como um todo cumpre os requisitos funcionais.
-Ferramenta: Cypress.
-Descrição: Simular a experiência do usuário e testar o sistema em um cenário completo, desde a importação de planilhas até a visualização e edição das prateleiras.
+* **Objetivo:** Validar que o sistema como um todo cumpre os requisitos funcionais.
+* **Ferramenta:** Cypress.
+* **Descrição:** Simular a experiência do usuário e testar o sistema em um cenário completo, desde a importação de planilhas até a visualização e edição das prateleiras.
 
 ### 3.4. Teste de Performance
 * **Objetivo:** Avaliar a resposta do sistema sob carga.

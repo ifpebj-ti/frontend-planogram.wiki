@@ -40,7 +40,7 @@ A imagem aprovada é enviada para o Docker Hub, que serve como um Container Regi
 
 ### 4.1 Deploy e Monitoramento
 O deploy da aplicação ocorre na Oracle Cloud, que fornece a infraestrutura necessária para executar a aplicação em produção.
-Após o deploy, o sistema entra em fase de monitoramento contínuo através do OCI Monitoring e OCI Logging, que rastreiam o desempenho, eventuais falhas, e logs do sistema, garantindo a estabilidade e a manutenção da segurança da aplicação em produção.
+Após o deploy, o sistema entra em fase de monitoramento contínuo com Grafana + Prometheus, uma combinação eficaz para visualização e coleta de métricas. O Prometheus é responsável por coletar dados de performance e uso de recursos da aplicação, como tempo de resposta das APIs, uso de CPU e memória, e taxa de requisições. Esses dados são enviados ao Grafana, que permite a criação de dashboards personalizados e a configuração de alertas para monitoramento em tempo real. Essa abordagem ajuda a rastrear o desempenho, identificar falhas e manter a segurança da aplicação em produção de maneira contínua e proativa.
 
 ## 3. Conclusão
 Este fluxo de trabalho segue práticas modernas de DevSecOps, onde a segurança é integrada ao ciclo de desenvolvimento desde o início. O uso de ferramentas de automação para testes e análise de segurança garante que a aplicação seja continuamente testada, segura, e pronta para deploy com mínima intervenção manual.

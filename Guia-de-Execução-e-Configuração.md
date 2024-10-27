@@ -34,3 +34,86 @@ Crie um arquivo _.env_ na raiz do projeto seguindo o modelo _.env.example_. As v
 * PORT: Porta na qual a aplicação será executada
 * JWT_SECRET: Chave secreta para tokens JWT
 
+#### 3.1.3. Configuração do Banco de Dados
+* Configurar o Banco de Dados Localmente
+* Se estiver utilizando o Docker:
+
+#### 3.1.4. Instalação de Dependências
+```bash
+npm install
+```
+
+#### 3.1.5. Migração do Banco de Dados
+* Executar Migrações:
+```bash
+npx prisma migrate dev
+```
+
+#### 3.1.6. Executar o Back-end
+```bash
+npm run dev
+```
+O servidor estará disponível em http://localhost:3001
+
+### 3.2. Configuração do Front-end
+#### 3.2.1 Clonar o Repositório do Front-end
+```bash
+git clone https://github.com/ifpebj-ti/frontend-planogram.git
+cd frontend-planogram
+```
+
+#### 3.2.2. Variáveis de Ambiente
+Crie um arquivo _.env_ na raiz do projeto seguindo o modelo _.env.example_. As variáveis incluem:
+* API_URL: URL do servidor back-end (ex.: http://localhost:3001)
+
+#### 3.2.3. Instalação de Dependências
+```bash
+npm install
+```
+
+#### 3.2.4. Executar o Front-end
+```bash
+npm run dev
+```
+A aplicação estará disponível em http://localhost:3000
+
+## 4. Executando Testes
+### 4.1. Back-end
+```bash
+npm run test
+```
+
+### 4.2. Front-end
+```bash
+npm run test
+```
+
+## 5. Verificação de Código e Qualidade
+### 5.1. ESLint
+Para verificar e formatar o código:
+```bash
+npm run lint
+```
+
+### 5.2. SonarQube
+Certifique-se de que o SonarQube está configurado e acessível para a execução dos testes de qualidade e segurança. Execute o SonarQube localmente para validar a qualidade do código:
+
+## 6. Importando Planilhas para Testes
+As planilhas para carga inicial de produtos podem ser importadas via funcionalidade de upload do front-end ou via script de importação disponível no repositório do back-end.
+
+## 7. Solução de Problemas Comuns
+### 7.1. Erro de Conexão com o Banco de Dados
+* Verifique se o banco de dados está em execução e as variáveis de ambiente DATABASE_URL estão corretas.
+
+### 7.2. Problemas de Execução de Testes
+* Certifique-se de que todas as dependências estão instaladas corretamente e que o banco de dados de teste está configurado.
+
+## 8. Monitoramento e Logs
+* O monitoramento do sistema será feito utilizando Prometheus para coleta de métricas e Grafana para visualização dessas métricas.
+* Configuração do Prometheus: Configure o Prometheus para monitorar o back-end e o banco de dados.
+* Configuração do Grafana: Adicione o Prometheus como fonte de dados no Grafana e crie dashboards para monitorar o uso de CPU, memória e o tempo de resposta das APIs.
+
+## 9. Execução com Docker
+
+## 10. Conclusão
+Este guia fornece todas as instruções para configurar, instalar e executar o projeto de Planograma com repositórios separados para o back-end e o front-end. Certifique-se de seguir todos os passos, desde a instalação das dependências até a configuração de monitoramento, para garantir que o projeto funcione corretamente.

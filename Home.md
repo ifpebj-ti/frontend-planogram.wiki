@@ -31,6 +31,7 @@ Aqui você encontrará informações detalhadas sobre a estrutura do projeto, gu
 * [Análise de Concorrência](https://github.com/ifpebj-ti/frontend-planogram/wiki/An%C3%A1lise-de-Concorr%C3%AAncia)
 * [Documento de Requisitos (User Stories)](https://github.com/ifpebj-ti/frontend-planogram/wiki/Documento-de-Requisitos-(User-Stories))
 * [Documento de Arquitetura de Desenvolvimento](https://github.com/ifpebj-ti/frontend-planogram/wiki/Documento-de-Arquitetura-de-Desenvolvimento)
+* [Guia de Execução e Configuração](https://github.com/ifpebj-ti/frontend-planogram/wiki/Guia-de-Execu%C3%A7%C3%A3o-e-Configura%C3%A7%C3%A3o)
 * [Documento de Modelagem de Dados](https://github.com/ifpebj-ti/frontend-planogram/wiki/Documento-de-Modelagem-de-Dados)
 * [Modelagem de Ameaças](https://github.com/ifpebj-ti/frontend-planogram/wiki/Modelagem-de-Amea%C3%A7as)
 * [Plano de Testes](https://github.com/ifpebj-ti/frontend-planogram/wiki/Plano-de-Testes)

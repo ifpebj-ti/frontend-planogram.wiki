@@ -35,8 +35,19 @@ Crie um arquivo _.env_ na raiz do projeto seguindo o modelo _.env.example_. As v
 * JWT_SECRET: Chave secreta para tokens JWT
 
 #### 3.1.3. Configuração do Banco de Dados
-* Configurar o Banco de Dados Localmente
+* Configurar o Banco de Dados Localmente:
+Caso opte pelo PostgreSQL local, faça o login e crie o banco de dados para o projeto.
+
 * Se estiver utilizando o Docker:
+Primeiramente, atente-se a definir as variáveis no _.env_:
+  * POSTGRES_USER: Nome de usuário para conexão com o PostgreSQL.
+  * POSTGRES_PASSWORD: Senha do usuário PostgreSQL.
+  * POSTGRES_DB: Nome do banco de dados a ser utilizado.
+
+O comando abaixo iniciará o banco de dados PostgreSQL e outros serviços necessários.
+```bash
+docker-compose up -d
+```
 
 #### 3.1.4. Instalação de Dependências
 ```bash

@@ -12,9 +12,8 @@ Este guia descreve como configurar e executar o projeto de planograma da farmác
 * **PostgreSQL** (mas pode ser rodado via Docker)
 * **npm** (gerenciador de pacotes)
 * **VSCode** com extensões recomendadas:
- * SonarLint
- * ESLint
-
+  * SonarLint
+  * ESLint
 
 ### 2.2. Requisitos de Hardware
 * **Processador** com suporte a virtualização (para rodar containers Docker)
@@ -24,7 +23,7 @@ Este guia descreve como configurar e executar o projeto de planograma da farmác
 ## 3. Configuração do Ambiente Local
 ### 3.1. Configuração do Back-end
 #### 3.1.1 Clonar o Repositório do Back-end
-```bash
-git clone https://github.com/ifpebj-ti/backend-planogram.git
-cd backend-planogram
-```
+  ```bash
+  git clone https://github.com/ifpebj-ti/backend-planogram.git
+  cd backend-planogram
+  ```

@@ -60,6 +60,11 @@ npm install
 npx prisma migrate dev
 ```
 
+* Execute o comando de seed para popular o banco de dados com dados iniciais:
+```bash
+npx prisma db seed
+```
+
 #### 3.1.6. Executar o Back-end
 ```bash
 npm run dev

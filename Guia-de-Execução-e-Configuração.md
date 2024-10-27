@@ -22,8 +22,15 @@ Este guia descreve como configurar e executar o projeto de planograma da farmác
 
 ## 3. Configuração do Ambiente Local
 ### 3.1. Configuração do Back-end
-#### 3.1.1 Clonar o Repositório do Back-end
-  ```bash
-  git clone https://github.com/ifpebj-ti/backend-planogram.git
-  cd backend-planogram
-  ```
+#### 3.1.1. Clonar o Repositório do Back-end
+```bash
+git clone https://github.com/ifpebj-ti/backend-planogram.git
+cd backend-planogram
+```
+
+#### 3.1.2. Variáveis de Ambiente
+Crie um arquivo _.env_ na raiz do projeto seguindo o modelo _.env.example_. As variáveis incluem:
+* DATABASE_URL: URL de conexão com o banco de dados PostgreSQL
+* PORT: Porta na qual a aplicação será executada
+* JWT_SECRET: Chave secreta para tokens JWT
+

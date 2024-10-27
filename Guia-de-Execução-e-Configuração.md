@@ -12,8 +12,8 @@ Este guia descreve como configurar e executar o projeto de planograma da farmác
 * **PostgreSQL** (mas pode ser rodado via Docker)
 * **npm** (gerenciador de pacotes)
 * **VSCode** com extensões recomendadas:
-  * SonarLint
-  * ESLint
+ * SonarLint
+ * ESLint
 
 
 ### 2.2. Requisitos de Hardware

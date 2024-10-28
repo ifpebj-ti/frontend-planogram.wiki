@@ -130,6 +130,13 @@ As planilhas para carga inicial de produtos podem ser importadas via funcionalid
 * Configuração do Grafana: Adicione o Prometheus como fonte de dados no Grafana e crie dashboards para monitorar o uso de CPU, memória e o tempo de resposta das APIs.
 
 ## 9. Execução com Docker
+Certifique-se primeiro de que as variáveis de ambiente nos arquivos _.env_ estão corretas para o uso com Docker. Execute para cada um dos repositórios (Back-end e Front-end): 
+```bash
+docker-compose up --build
+```
+Após a execução do comando, você poderá acessar a aplicação através do navegador:
+* Front-end: http://localhost:3000/
+* Back-end: http://localhost:3001/ (não acessível diretamente, mas servindo a API para o front-end)
 
 ## 10. Conclusão
 Este guia fornece todas as instruções para configurar, instalar e executar o projeto de Planograma com repositórios separados para o back-end e o front-end. Certifique-se de seguir todos os passos, desde a instalação das dependências até a configuração de monitoramento, para garantir que o projeto funcione corretamente.

@@ -9,16 +9,19 @@ O objetivo principal é validar as funcionalidades e garantir que o sistema oper
 * **Objetivo:** Verificar a funcionalidade de componentes isolados do sistema.
 * **Ferramenta:** Jest.
 * **Descrição:** Cada componente será testado individualmente para garantir que ele funcione conforme o esperado, de forma independente.
+* **Critérios de Aceitação:** Cada teste deve passar com 100% de cobertura de código.
 
 ### 3.2. Teste de Integração
 * **Objetivo:** Garantir que os módulos do sistema interajam corretamente.
 * **Ferramenta:** Jest.
 * **Descrição:** Testar a integração entre diferentes módulos, como o módulo de prateleiras e o de movimentação de slots/categoria.
+* **Critérios de Aceitação:** Todas as interações entre os módulos devem ser concluídas com sucesso, sem erros.
 
 ### 3.3. Teste de Sistema (End-to-End)
 * **Objetivo:** Validar que o sistema como um todo cumpre os requisitos funcionais.
 * **Ferramenta:** Cypress.
 * **Descrição:** Simular a experiência do usuário e testar o sistema em um cenário completo, desde a importação de planilhas até a visualização e edição das prateleiras.
+* **Critérios de Aceitação:** O sistema deve permitir a execução bem-sucedida de todos os fluxos de trabalho definidos.
 
 ### 3.4. Teste de Performance
 * **Objetivo:** Avaliar a resposta do sistema sob carga.
@@ -37,3 +40,6 @@ O objetivo principal é validar as funcionalidades e garantir que o sistema oper
 * **Ferramenta:** OWASP ZAP.
 * **Descrição:** Testar o sistema contra ameaças de segurança, como SQL Injection, Cross-Site Scripting (XSS), entre outras.
 * **Critérios de Aceitação:** O sistema não deve apresentar vulnerabilidades de segurança críticas.
+
+## 4. Conclusão
+Os testes são fundamentais para o sucesso do projeto, pois garantem a qualidade e a segurança do Sistema de Planograma de Farmácia. Após a conclusão dos testes, as falhas identificadas serão corrigidas, e um novo ciclo de testes será realizado para assegurar a integridade do sistema.

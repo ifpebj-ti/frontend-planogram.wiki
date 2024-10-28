@@ -124,6 +124,12 @@ As planilhas para carga inicial de produtos podem ser importadas via funcionalid
 ### 7.2. Problemas de Execução de Testes
 * Certifique-se de que todas as dependências estão instaladas corretamente e que o banco de dados de teste está configurado.
 
+### 7.3. Conflitos de Portas
+* Confira se outras aplicações estão usando as mesmas portas (3000 para o front-end e 3001 para o back-end).
+
+### 7.4. Problemas de CORS (Cross-Origin Resource Sharing)
+* Verifique as configurações de CORS no back-end, assegurando que a origem do front-end esteja incluída nas permissões. Utilize middleware apropriado para habilitar CORS no servidor.
+
 ## 8. Monitoramento e Logs
 * O monitoramento do sistema será feito utilizando Prometheus para coleta de métricas e Grafana para visualização dessas métricas.
 * Configuração do Prometheus: Configure o Prometheus para monitorar o back-end e o banco de dados.

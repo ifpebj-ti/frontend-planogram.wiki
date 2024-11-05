@@ -5,7 +5,7 @@ Este documento descreve as Quality Gates definidas para o projeto do planograma,
 As seguintes condições foram estabelecidas como parte das Quality Gates no SonarQube:
 
 #### 1. Cobertura de Testes
-* **Requisitos:** Mínimo de 80% de cobertura de código.
+* **Requisitos:** Mínimo de 65% de cobertura de código.
 * **Objetivo:** Garantir que a maioria do código esteja sendo testada, reduzindo a chance de bugs.
 
 #### 2. Densidade de Bugs

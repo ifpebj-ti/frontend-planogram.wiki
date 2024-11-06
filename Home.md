@@ -37,4 +37,5 @@ Aqui você encontrará informações detalhadas sobre a estrutura do projeto, gu
 * [Guia de Boas Práticas de Desenvolvimento Seguro](https://github.com/ifpebj-ti/frontend-planogram/wiki/Guia-de-Boas-Pr%C3%A1ticas-de-Desenvolvimento-Seguro)
 * [Critérios de Qualidade de Código no SonarQube](https://github.com/ifpebj-ti/frontend-planogram/wiki/Crit%C3%A9rios-de-Qualidade-de-C%C3%B3digo-no-SonarQube)
 * [Plano de Testes](https://github.com/ifpebj-ti/frontend-planogram/wiki/Plano-de-Testes)
+* [Processo de Criação dos Testes Unitários](https://github.com/ifpebj-ti/frontend-planogram/wiki/Processo-de-Cria%C3%A7%C3%A3o-dos-Testes-Unit%C3%A1rios)
 * [DevSecOps (CI/CD e Deploy)](https://github.com/ifpebj-ti/frontend-planogram/wiki/DevSecOps-(CI-CD-e-Deploy))

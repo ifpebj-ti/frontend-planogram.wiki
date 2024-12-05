@@ -1,6 +1,8 @@
 ## 👋 Bem-vindo à Wiki do Projeto Planograma!
 Este espaço foi criado para fornecer uma visão abrangente e detalhada sobre o Projeto Planograma, que visa otimizar a disposição de produtos em prateleiras de acordo com seu fluxo de entrada e saída.
 
+**Sprint Report Planograma:** https://www.canva.com/design/DAGSc-spuq8/P0PojNMC0plCkPMcsOjg9g/view?utm_content=DAGSc-spuq8&utm_campaign=designshare&utm_medium=link&utm_source=editor
+
 ## 🔎 Visão Geral do Projeto
 O Projeto Planograma tem como objetivo otimizar a organização e a visibilidade dos produtos em prateleiras, aumentando a eficiência nas vendas e melhorando a experiência do cliente. Através da análise do fluxo de entrada e saída dos produtos por slots, o projeto visa identificar quais itens apresentam alta, média e baixa rotatividade.
 

@@ -66,7 +66,7 @@ npx prisma db seed
 ```bash
 npm run dev
 ```
-O servidor estará disponível em http://localhost:3001
+O servidor estará disponível em http://localhost:8080
 
 ### 3.2. Configuração do Front-end
 #### 3.2.1 Clonar o Repositório do Front-end
@@ -77,7 +77,7 @@ cd frontend-planogram
 
 #### 3.2.2. Variáveis de Ambiente
 Crie um arquivo _.env_ na raiz do projeto seguindo o modelo _.env.example_. As variáveis incluem:
-* API_URL: URL do servidor back-end (ex.: http://localhost:3001)
+* API_URL: URL do servidor back-end (ex.: http://localhost:8080)
 
 #### 3.2.3. Instalação de Dependências
 ```bash
@@ -91,14 +91,14 @@ npm run dev
 A aplicação estará disponível em http://localhost:3000
 
 ## 4. Importando Planilhas para Testes
-As planilhas para carga inicial de produtos podem ser importadas via funcionalidade de upload do front-end. Acesse o modelo da planilha em: [Modelo Planilha]()
+As planilhas para carga inicial de produtos podem ser importadas via funcionalidade de upload do front-end. Acesse o modelo da planilha em: [Modelo Planilha](https://docs.google.com/spreadsheets/d/14LFZ6ciSnvVrWcEvSQz9gVBccA74NV1S/edit?usp=sharing&ouid=106399566503462383624&rtpof=true&sd=true)
 
 ## 5. Solução de Problemas Comuns
 ### 5.1. Erro de Conexão com o Banco de Dados
 * Verifique se o banco de dados está em execução e as variáveis de ambiente DATABASE_URL estão corretas.
 
 ### 5.2. Conflitos de Portas
-* Confira se outras aplicações estão usando as mesmas portas (3000 para o front-end e 3001 para o back-end).
+* Confira se outras aplicações estão usando as mesmas portas (3000 para o front-end e 8080 para o back-end).
 
 ## 6. Execução com Docker
 Certifique-se primeiro de que as variáveis de ambiente nos arquivos _.env_ estão corretas para o uso com Docker. Execute para cada um dos repositórios (Back-end e Front-end): 
@@ -107,7 +107,7 @@ docker-compose up --build
 ```
 Após a execução do comando, você poderá acessar a aplicação através do navegador:
 * Front-end: http://localhost:3000/
-* Back-end: http://localhost:3001/ (não acessível diretamente, mas servindo a API para o front-end)
+* Back-end: http://localhost:8080/ (não acessível diretamente, mas servindo a API para o front-end)
 
 ## 7. Conclusão
 Este guia apresenta todas as etapas necessárias para configurar, instalar e executar localmente o projeto de Planograma, com instruções separadas para os repositórios de back-end e front-end. Siga cada passo com atenção, desde a instalação das dependências até a configuração do ambiente, para assegurar que o projeto funcione corretamente.
